@@ -7,7 +7,7 @@ const dict = {
     'app.tagline': 'Tre i rad med sniglar. Tre var, och när alla är ute kryper de vidare en ruta i taget.',
     'app.credit': 'Spelidé: Katie Norling',
     'app.by': 'En <a href="https://knackpot.se" target="_blank" rel="noopener">Knackpot</a>-produkt',
-    'app.hub': 'Fler snigelspel på snails.se',
+    'app.hub': 'Fler snigelspel på snails.se', 'app.privacy': 'Integritet',
 
     'menu.mode': 'Spelläge', 'menu.opponent': 'Motståndare', 'menu.side': 'Du spelar', 'menu.speed': 'Snigelfart',
     'menu.start': 'Nytt parti', 'menu.continue': 'Fortsätt partiet', 'menu.help': 'Så spelar du', 'menu.install': 'Installera app',
@@ -88,7 +88,7 @@ const dict = {
     'app.tagline': 'Noughts and crosses with snails. Three each, and once they are all out they crawl on, one square at a time.',
     'app.credit': 'Game design by Katie Norling',
     'app.by': 'A <a href="https://knackpot.se" target="_blank" rel="noopener">Knackpot</a> product',
-    'app.hub': 'More snail games at snails.se',
+    'app.hub': 'More snail games at snails.se', 'app.privacy': 'Privacy',
 
     'menu.mode': 'Mode', 'menu.opponent': 'Opponent', 'menu.side': 'You play', 'menu.speed': 'Snail speed',
     'menu.start': 'New game', 'menu.continue': 'Continue', 'menu.help': 'How to play', 'menu.install': 'Install app',
